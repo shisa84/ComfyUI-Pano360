@@ -1,0 +1,239 @@
+{
+  "last_node_id": 398,
+  "last_link_id": 14,
+  "nodes": [
+    {
+      "id": 300,
+      "type": "Load360Image",
+      "pos": [
+        40,
+        700
+      ],
+      "size": [
+        340,
+        560
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "panorama",
+          "type": "IMAGE",
+          "links": []
+        },
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "links": [
+            13
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "Load360Image"
+      },
+      "widgets_values": [
+        "example.png",
+        0.0,
+        0.0,
+        90.0,
+        1024,
+        576,
+        false
+      ],
+      "title": "Input 360 panorama (drag to frame the photo)",
+      "color": "#2f8f4e",
+      "bgcolor": "#1d5a32"
+    },
+    {
+      "id": 305,
+      "type": "SaveImage",
+      "pos": [
+        1001,
+        90
+      ],
+      "size": [
+        400,
+        650
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 14
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "SaveImage"
+      },
+      "widgets_values": [
+        "pano_views/view"
+      ],
+      "title": "Save photo or sheet"
+    },
+    {
+      "id": 390,
+      "type": "MarkdownNote",
+      "pos": [
+        40,
+        120
+      ],
+      "size": [
+        520,
+        480
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "MarkdownNote"
+      },
+      "widgets_values": [
+        "# 360 panorama -> photo or views sheet\n\nLoads a 2:1 equirectangular panorama in a 360 viewer: drag to turn, wheel to zoom, double-click to reset.\nThe white frame is the camera: `width` / `height` set its size and shape, `yaw_deg` / `pitch_deg` /\n`h_fov_deg` follow the viewer.\n\nThe `sheet` toggle on the loader picks what goes out of **image**:\n- **photo**: the frame alone, one normal camera photo.\n- **views sheet**: the frame is view 1, then views turning right around the full turn, stacked in one\n  column on a white page. This is the image to give a video model as the location reference. The number\n  of views follows `h_fov_deg` so that neighbours share about a third (90 deg -> 6 views, 60 deg -> 9);\n  the viewer says how many at the bottom left.\n\nThe detail of a view is the panorama width x h_fov / 360: upscale the panorama first if the views look\nsoft. If the panorama's left and right edges do not match, the view that looks backwards shows the break.\n\n## Custom nodes (in `ComfyUI/custom_nodes/`)\n- **ComfyUI-KJNodes** (Set / Get nodes that link the groups): https://github.com/kijai/ComfyUI-KJNodes\n"
+      ],
+      "title": "What this does"
+    },
+    {
+      "id": 397,
+      "type": "SetNode",
+      "pos": [
+        424,
+        785
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "link": 13
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": []
+        }
+      ],
+      "title": "Set_image",
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "image"
+      },
+      "widgets_values": [
+        "image"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 398,
+      "type": "GetNode",
+      "pos": [
+        736,
+        119
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            14
+          ]
+        }
+      ],
+      "title": "Get_image",
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "widgets_values": [
+        "image"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    }
+  ],
+  "links": [
+    [
+      13,
+      300,
+      1,
+      397,
+      0,
+      "IMAGE"
+    ],
+    [
+      14,
+      398,
+      0,
+      305,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "1  SETTINGS",
+      "bounding": [
+        0,
+        0,
+        606,
+        1300
+      ],
+      "color": "#2f8f4e",
+      "flags": {}
+    },
+    {
+      "id": 2,
+      "title": "2  SAVE",
+      "bounding": [
+        716,
+        0,
+        725,
+        780
+      ],
+      "color": "#6b6b6b",
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.35,
+      "offset": [
+        100,
+        100
+      ]
+    }
+  },
+  "version": 0.4
+}

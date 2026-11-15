@@ -1,0 +1,4484 @@
+{
+  "last_node_id": 241,
+  "last_link_id": 116,
+  "nodes": [
+    {
+      "id": 104,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        660,
+        120
+      ],
+      "size": [
+        460,
+        300
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "value",
+          "type": "STRING",
+          "widget": {
+            "name": "value"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            50
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "widgets_values": [
+        "Standing in the middle of the double-height seaside living room of <Picture 1> at dusk: straight ahead the two long dark sofas around a low dark coffee table on a rug, with floor-to-ceiling windows over the sea behind them; to the right the black marble wall with a big TV and warm light strips, then a wall of tall dark wood panels; behind, a corridor and glass doors to a terrace with a sun lounger; to the left more tall sea-view windows; a glossy black marble floor with white veins all around and a dark ceiling with small spotlights overhead."
+      ],
+      "title": "EDIT ME - Scene: the place of <Picture 1>, then what is ahead / right / behind / left / overhead",
+      "color": "#2f8f4e",
+      "bgcolor": "#1d5a32"
+    },
+    {
+      "id": 103,
+      "type": "StringConcatenate",
+      "pos": [
+        1362,
+        1942
+      ],
+      "size": [
+        360,
+        180
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "string_a",
+          "type": "STRING",
+          "widget": {
+            "name": "string_a"
+          },
+          "link": null
+        },
+        {
+          "name": "string_b",
+          "type": "STRING",
+          "widget": {
+            "name": "string_b"
+          },
+          "link": 51
+        },
+        {
+          "name": "delimiter",
+          "type": "STRING",
+          "widget": {
+            "name": "delimiter"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            66
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "StringConcatenate"
+      },
+      "widgets_values": [
+        "eqr360 360-degree equirectangular panorama video: the whole sphere around the viewer unwrapped into one frame, straight ahead in the centre, directly behind at the left and right edges which join seamlessly, the horizon running straight across the middle.",
+        "",
+        " "
+      ],
+      "title": "Prompt = eqr360 trigger + layout + scene"
+    },
+    {
+      "id": 107,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        660,
+        840
+      ],
+      "size": [
+        460,
+        220
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "value",
+          "type": "STRING",
+          "widget": {
+            "name": "value"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            52
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "widgets_values": [
+        "A dark luxury double-height interior, glossy black marble floor, warm wood wall panels with amber LED strips, dusk light."
+      ],
+      "title": "EDIT ME - Seam repair: style only (materials, colours, light, NO furniture)",
+      "color": "#2f8f4e",
+      "bgcolor": "#1d5a32"
+    },
+    {
+      "id": 105,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        660,
+        520
+      ],
+      "size": [
+        460,
+        220
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "value",
+          "type": "STRING",
+          "widget": {
+            "name": "value"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            55
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "widgets_values": [
+        "The green area is a plain warm wood panelled wall with one tall wooden door and empty black marble floor in front of it."
+      ],
+      "title": "EDIT ME - Seam repair: what replaces the green band (behind the camera)",
+      "color": "#2f8f4e",
+      "bgcolor": "#1d5a32"
+    },
+    {
+      "id": 108,
+      "type": "StringConcatenate",
+      "pos": [
+        1355,
+        1642
+      ],
+      "size": [
+        360,
+        180
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "string_a",
+          "type": "STRING",
+          "widget": {
+            "name": "string_a"
+          },
+          "link": null
+        },
+        {
+          "name": "string_b",
+          "type": "STRING",
+          "widget": {
+            "name": "string_b"
+          },
+          "link": 53
+        },
+        {
+          "name": "delimiter",
+          "type": "STRING",
+          "widget": {
+            "name": "delimiter"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            54
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "StringConcatenate"
+      },
+      "widgets_values": [
+        "Fill the green spaces according to the image. Outpaint as a seamless 360 equirectangular panorama (2:1). Keep the horizon level. Match left and right edges.",
+        "",
+        " "
+      ],
+      "title": "Repair prompt: Klein trigger + style"
+    },
+    {
+      "id": 109,
+      "type": "StringConcatenate",
+      "pos": [
+        1968,
+        1620
+      ],
+      "size": [
+        360,
+        180
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "string_a",
+          "type": "STRING",
+          "widget": {
+            "name": "string_a"
+          },
+          "link": 54
+        },
+        {
+          "name": "string_b",
+          "type": "STRING",
+          "widget": {
+            "name": "string_b"
+          },
+          "link": 56
+        },
+        {
+          "name": "delimiter",
+          "type": "STRING",
+          "widget": {
+            "name": "delimiter"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            83
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "StringConcatenate"
+      },
+      "widgets_values": [
+        "",
+        "",
+        " "
+      ],
+      "title": "Repair prompt + back"
+    },
+    {
+      "id": 1,
+      "type": "UNETLoader",
+      "pos": [
+        1669,
+        90
+      ],
+      "size": [
+        380,
+        82
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "unet_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "unet_name"
+          },
+          "link": null
+        },
+        {
+          "name": "weight_dtype",
+          "type": "COMBO",
+          "widget": {
+            "name": "weight_dtype"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            57
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "UNETLoader"
+      },
+      "widgets_values": [
+        "minimax_h3_image_pruned_int8_convrot.safetensors",
+        "default"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        2139,
+        90
+      ],
+      "size": [
+        380,
+        82
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 57
+        },
+        {
+          "name": "lora_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "lora_name"
+          },
+          "link": null
+        },
+        {
+          "name": "strength_model",
+          "type": "FLOAT",
+          "widget": {
+            "name": "strength_model"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            69
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoraLoaderModelOnly"
+      },
+      "widgets_values": [
+        "h3-360-equirect-lora-v1.safetensors",
+        0.75
+      ],
+      "title": "360 LoRA (0.75)"
+    },
+    {
+      "id": 3,
+      "type": "CLIPLoader",
+      "pos": [
+        1669,
+        292
+      ],
+      "size": [
+        360,
+        106
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "clip_name"
+          },
+          "link": null
+        },
+        {
+          "name": "type",
+          "type": "COMBO",
+          "widget": {
+            "name": "type"
+          },
+          "link": null
+        },
+        {
+          "name": "device",
+          "type": "COMBO",
+          "widget": {
+            "name": "device"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            61
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPLoader"
+      },
+      "widgets_values": [
+        "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "minimax",
+        "default"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "VAELoader",
+      "pos": [
+        1669,
+        478
+      ],
+      "size": [
+        360,
+        58
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "vae_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "vae_name"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            63
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAELoader"
+      },
+      "widgets_values": [
+        "minimax_h3_image_vae_fp16.safetensors"
+      ]
+    },
+    {
+      "id": 41,
+      "type": "UNETLoader",
+      "pos": [
+        40,
+        1620
+      ],
+      "size": [
+        340,
+        82
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "unet_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "unet_name"
+          },
+          "link": null
+        },
+        {
+          "name": "weight_dtype",
+          "type": "COMBO",
+          "widget": {
+            "name": "weight_dtype"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            58
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "UNETLoader"
+      },
+      "widgets_values": [
+        "flux-2-klein-9b-fp8.safetensors",
+        "default"
+      ],
+      "title": "Klein 9B (seam repair)"
+    },
+    {
+      "id": 42,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        470,
+        1620
+      ],
+      "size": [
+        340,
+        82
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 58
+        },
+        {
+          "name": "lora_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "lora_name"
+          },
+          "link": null
+        },
+        {
+          "name": "strength_model",
+          "type": "FLOAT",
+          "widget": {
+            "name": "strength_model"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            96
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoraLoaderModelOnly"
+      },
+      "widgets_values": [
+        "flux-2-klein-9B-360-erp-outpaint-lora_V1.safetensors",
+        1.5
+      ],
+      "title": "Klein 360 outpaint LoRA (1.5)"
+    },
+    {
+      "id": 43,
+      "type": "CLIPLoader",
+      "pos": [
+        40,
+        1822
+      ],
+      "size": [
+        320,
+        106
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "clip_name"
+          },
+          "link": null
+        },
+        {
+          "name": "type",
+          "type": "COMBO",
+          "widget": {
+            "name": "type"
+          },
+          "link": null
+        },
+        {
+          "name": "device",
+          "type": "COMBO",
+          "widget": {
+            "name": "device"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            85
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPLoader"
+      },
+      "widgets_values": [
+        "qwen_3_8b_fp8mixed.safetensors",
+        "flux2",
+        "default"
+      ]
+    },
+    {
+      "id": 44,
+      "type": "VAELoader",
+      "pos": [
+        40,
+        2008
+      ],
+      "size": [
+        320,
+        58
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "vae_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "vae_name"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            90
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAELoader"
+      },
+      "widgets_values": [
+        "flux2-vae.safetensors"
+      ],
+      "title": "Klein VAE"
+    },
+    {
+      "id": 10,
+      "type": "LoadImage",
+      "pos": [
+        40,
+        980
+      ],
+      "size": [
+        360,
+        400
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "COMBO",
+          "widget": {
+            "name": "image"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            59
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "salon_vue1.png",
+        "image"
+      ],
+      "title": "Reference photo of the place (<Picture 1>)",
+      "color": "#2f8f4e",
+      "bgcolor": "#1d5a32"
+    },
+    {
+      "id": 11,
+      "type": "ImageScaleToTotalPixels",
+      "pos": [
+        2890,
+        1680
+      ],
+      "size": [
+        300,
+        106
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 60
+        },
+        {
+          "name": "upscale_method",
+          "type": "COMBO",
+          "widget": {
+            "name": "upscale_method"
+          },
+          "link": null
+        },
+        {
+          "name": "megapixels",
+          "type": "FLOAT",
+          "widget": {
+            "name": "megapixels"
+          },
+          "link": null
+        },
+        {
+          "name": "resolution_steps",
+          "type": "INT",
+          "widget": {
+            "name": "resolution_steps"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            65
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ImageScaleToTotalPixels"
+      },
+      "widgets_values": [
+        "lanczos",
+        4.0,
+        32
+      ]
+    },
+    {
+      "id": 20,
+      "type": "MiniMaxH3ImageConditioning",
+      "pos": [
+        3605,
+        1620
+      ],
+      "size": [
+        360,
+        200
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 62
+        },
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "prompt"
+          },
+          "link": 67
+        },
+        {
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": null
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": null
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 64,
+          "shape": 7
+        },
+        {
+          "name": "images.image_1",
+          "type": "IMAGE",
+          "shape": 7,
+          "link": 65
+        }
+      ],
+      "outputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            68,
+            71
+          ]
+        },
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            73
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "MiniMaxH3ImageConditioning"
+      },
+      "widgets_values": [
+        "",
+        1024,
+        512
+      ],
+      "title": "Keep a 2:1 size (1024x512)"
+    },
+    {
+      "id": 21,
+      "type": "ConditioningZeroOut",
+      "pos": [
+        4055,
+        1774
+      ],
+      "size": [
+        240,
+        46
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "link": 68
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            72
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ConditioningZeroOut"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 22,
+      "type": "KSampler",
+      "pos": [
+        4555,
+        1620
+      ],
+      "size": [
+        300,
+        262
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 70
+        },
+        {
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": null
+        },
+        {
+          "name": "steps",
+          "type": "INT",
+          "widget": {
+            "name": "steps"
+          },
+          "link": null
+        },
+        {
+          "name": "cfg",
+          "type": "FLOAT",
+          "widget": {
+            "name": "cfg"
+          },
+          "link": null
+        },
+        {
+          "name": "sampler_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "sampler_name"
+          },
+          "link": null
+        },
+        {
+          "name": "scheduler",
+          "type": "COMBO",
+          "widget": {
+            "name": "scheduler"
+          },
+          "link": null
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 71
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 72
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 73
+        },
+        {
+          "name": "denoise",
+          "type": "FLOAT",
+          "widget": {
+            "name": "denoise"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            74
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSampler"
+      },
+      "widgets_values": [
+        7,
+        "randomize",
+        6,
+        1.0,
+        "euler",
+        "simple",
+        1.0
+      ]
+    },
+    {
+      "id": 23,
+      "type": "VAEDecode",
+      "pos": [
+        5100,
+        1620
+      ],
+      "size": [
+        220,
+        46
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 74
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 75
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            76,
+            77
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 24,
+      "type": "SaveImage",
+      "pos": [
+        5592,
+        1620
+      ],
+      "size": [
+        520,
+        340
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 76
+        },
+        {
+          "name": "filename_prefix",
+          "type": "STRING",
+          "widget": {
+            "name": "filename_prefix"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SaveImage"
+      },
+      "widgets_values": [
+        "h3_360/h3image_raw"
+      ],
+      "title": "Raw panorama (before seam repair)"
+    },
+    {
+      "id": 51,
+      "type": "GetImageSize",
+      "pos": [
+        6495,
+        1956
+      ],
+      "size": [
+        220,
+        66
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 78
+        }
+      ],
+      "outputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "links": [
+            112
+          ]
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "links": [
+            114
+          ]
+        },
+        {
+          "name": "batch_size",
+          "type": "INT",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "GetImageSize"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 52,
+      "type": "ImageScale",
+      "pos": [
+        6495,
+        1620
+      ],
+      "size": [
+        300,
+        130
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 79
+        },
+        {
+          "name": "upscale_method",
+          "type": "COMBO",
+          "widget": {
+            "name": "upscale_method"
+          },
+          "link": null
+        },
+        {
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": null
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": null
+        },
+        {
+          "name": "crop",
+          "type": "COMBO",
+          "widget": {
+            "name": "crop"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            80,
+            81
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ImageScale"
+      },
+      "widgets_values": [
+        "lanczos",
+        1440,
+        720,
+        "disabled"
+      ],
+      "title": "Work size 1440x720"
+    },
+    {
+      "id": 53,
+      "type": "ERPRoll",
+      "pos": [
+        6885,
+        1620
+      ],
+      "size": [
+        300,
+        58
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 80
+        },
+        {
+          "name": "green_band",
+          "type": "FLOAT",
+          "widget": {
+            "name": "green_band"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            82,
+            88
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ERPRoll"
+      },
+      "widgets_values": [
+        0.34
+      ],
+      "title": "Roll 180 + green band behind the camera"
+    },
+    {
+      "id": 54,
+      "type": "ERPRoll",
+      "pos": [
+        6885,
+        1778
+      ],
+      "size": [
+        300,
+        58
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 81
+        },
+        {
+          "name": "green_band",
+          "type": "FLOAT",
+          "widget": {
+            "name": "green_band"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            105
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ERPRoll"
+      },
+      "widgets_values": [
+        0.0
+      ],
+      "title": "Roll 180 (generated panorama)"
+    },
+    {
+      "id": 55,
+      "type": "PreviewImage",
+      "pos": [
+        7477,
+        1620
+      ],
+      "size": [
+        300,
+        200
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 82
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      },
+      "widgets_values": [],
+      "title": "Band to regenerate"
+    },
+    {
+      "id": 60,
+      "type": "CLIPTextEncode",
+      "pos": [
+        8182,
+        1620
+      ],
+      "size": [
+        300,
+        120
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "text",
+          "type": "STRING",
+          "widget": {
+            "name": "text"
+          },
+          "link": 84
+        },
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 86
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            92
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        ""
+      ],
+      "title": "Repair +"
+    },
+    {
+      "id": 61,
+      "type": "CLIPTextEncode",
+      "pos": [
+        8182,
+        2025
+      ],
+      "size": [
+        300,
+        120
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "text",
+          "type": "STRING",
+          "widget": {
+            "name": "text"
+          },
+          "link": null
+        },
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 87
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            94
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        "text, worst quality, blurry, ugly"
+      ],
+      "title": "Repair -"
+    },
+    {
+      "id": 62,
+      "type": "VAEEncode",
+      "pos": [
+        8182,
+        1840
+      ],
+      "size": [
+        220,
+        46
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "pixels",
+          "type": "IMAGE",
+          "link": 89
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 91
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            93,
+            95
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEEncode"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 63,
+      "type": "ReferenceLatent",
+      "pos": [
+        8572,
+        1620
+      ],
+      "size": [
+        220,
+        46
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "link": 92
+        },
+        {
+          "name": "latent",
+          "type": "LATENT",
+          "link": 93,
+          "shape": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            98
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ReferenceLatent"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 64,
+      "type": "ReferenceLatent",
+      "pos": [
+        8572,
+        1840
+      ],
+      "size": [
+        220,
+        46
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "link": 94
+        },
+        {
+          "name": "latent",
+          "type": "LATENT",
+          "link": 95,
+          "shape": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            99
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ReferenceLatent"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 65,
+      "type": "EmptyFlux2LatentImage",
+      "pos": [
+        8572,
+        1986
+      ],
+      "size": [
+        240,
+        106
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": null
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": null
+        },
+        {
+          "name": "batch_size",
+          "type": "INT",
+          "widget": {
+            "name": "batch_size"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            100
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "EmptyFlux2LatentImage"
+      },
+      "widgets_values": [
+        1440,
+        720,
+        1
+      ]
+    },
+    {
+      "id": 66,
+      "type": "KSampler",
+      "pos": [
+        9125,
+        1620
+      ],
+      "size": [
+        300,
+        262
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 97
+        },
+        {
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": null
+        },
+        {
+          "name": "steps",
+          "type": "INT",
+          "widget": {
+            "name": "steps"
+          },
+          "link": null
+        },
+        {
+          "name": "cfg",
+          "type": "FLOAT",
+          "widget": {
+            "name": "cfg"
+          },
+          "link": null
+        },
+        {
+          "name": "sampler_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "sampler_name"
+          },
+          "link": null
+        },
+        {
+          "name": "scheduler",
+          "type": "COMBO",
+          "widget": {
+            "name": "scheduler"
+          },
+          "link": null
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 98
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 99
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 100
+        },
+        {
+          "name": "denoise",
+          "type": "FLOAT",
+          "widget": {
+            "name": "denoise"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            101
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSampler"
+      },
+      "widgets_values": [
+        102,
+        "randomize",
+        4,
+        1.0,
+        "euler",
+        "simple",
+        1.0
+      ],
+      "title": "Klein 4 steps"
+    },
+    {
+      "id": 67,
+      "type": "VAEDecode",
+      "pos": [
+        9702,
+        1620
+      ],
+      "size": [
+        220,
+        46
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 101
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 102
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            107
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 70,
+      "type": "ImageColorToMask",
+      "pos": [
+        10497,
+        1620
+      ],
+      "size": [
+        240,
+        58
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 103
+        },
+        {
+          "name": "color",
+          "type": "INT",
+          "widget": {
+            "name": "color"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": [
+            104
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ImageColorToMask"
+      },
+      "widgets_values": [
+        65280
+      ],
+      "title": "Green band -> mask"
+    },
+    {
+      "id": 71,
+      "type": "GrowMaskWithBlur",
+      "pos": [
+        10827,
+        1620
+      ],
+      "size": [
+        280,
+        250
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 104
+        },
+        {
+          "name": "expand",
+          "type": "INT",
+          "widget": {
+            "name": "expand"
+          },
+          "link": null
+        },
+        {
+          "name": "incremental_expandrate",
+          "type": "FLOAT",
+          "widget": {
+            "name": "incremental_expandrate"
+          },
+          "link": null
+        },
+        {
+          "name": "tapered_corners",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "tapered_corners"
+          },
+          "link": null
+        },
+        {
+          "name": "flip_input",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "flip_input"
+          },
+          "link": null
+        },
+        {
+          "name": "blur_radius",
+          "type": "FLOAT",
+          "widget": {
+            "name": "blur_radius"
+          },
+          "link": null
+        },
+        {
+          "name": "lerp_alpha",
+          "type": "FLOAT",
+          "widget": {
+            "name": "lerp_alpha"
+          },
+          "link": null
+        },
+        {
+          "name": "decay_factor",
+          "type": "FLOAT",
+          "widget": {
+            "name": "decay_factor"
+          },
+          "link": null
+        },
+        {
+          "name": "fill_holes",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "fill_holes"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "mask",
+          "type": "MASK",
+          "links": [
+            109
+          ]
+        },
+        {
+          "name": "mask_inverted",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "GrowMaskWithBlur"
+      },
+      "widgets_values": [
+        -16,
+        0.0,
+        true,
+        false,
+        16.0,
+        1.0,
+        1.0,
+        false
+      ],
+      "title": "Soft edge inside the band"
+    },
+    {
+      "id": 72,
+      "type": "ImageCompositeMasked",
+      "pos": [
+        11402,
+        1620
+      ],
+      "size": [
+        300,
+        140
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "destination",
+          "type": "IMAGE",
+          "link": 106
+        },
+        {
+          "name": "source",
+          "type": "IMAGE",
+          "link": 108
+        },
+        {
+          "name": "x",
+          "type": "INT",
+          "widget": {
+            "name": "x"
+          },
+          "link": null
+        },
+        {
+          "name": "y",
+          "type": "INT",
+          "widget": {
+            "name": "y"
+          },
+          "link": null
+        },
+        {
+          "name": "resize_source",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "resize_source"
+          },
+          "link": null
+        },
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 109,
+          "shape": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            110
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ImageCompositeMasked"
+      },
+      "widgets_values": [
+        0,
+        0,
+        false
+      ],
+      "title": "Klein only in the band"
+    },
+    {
+      "id": 73,
+      "type": "ERPRoll",
+      "pos": [
+        11792,
+        1620
+      ],
+      "size": [
+        260,
+        58
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 110
+        },
+        {
+          "name": "green_band",
+          "type": "FLOAT",
+          "widget": {
+            "name": "green_band"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            111
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ERPRoll"
+      },
+      "widgets_values": [
+        0.0
+      ],
+      "title": "Roll back"
+    },
+    {
+      "id": 74,
+      "type": "ImageScale",
+      "pos": [
+        12322,
+        1620
+      ],
+      "size": [
+        300,
+        130
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 111
+        },
+        {
+          "name": "upscale_method",
+          "type": "COMBO",
+          "widget": {
+            "name": "upscale_method"
+          },
+          "link": null
+        },
+        {
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": 113
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": 115
+        },
+        {
+          "name": "crop",
+          "type": "COMBO",
+          "widget": {
+            "name": "crop"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            116
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ImageScale"
+      },
+      "widgets_values": [
+        "lanczos",
+        1024,
+        512,
+        "disabled"
+      ],
+      "title": "Back to the generated size"
+    },
+    {
+      "id": 75,
+      "type": "SaveImage",
+      "pos": [
+        12712,
+        1620
+      ],
+      "size": [
+        520,
+        340
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 116
+        },
+        {
+          "name": "filename_prefix",
+          "type": "STRING",
+          "widget": {
+            "name": "filename_prefix"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SaveImage"
+      },
+      "widgets_values": [
+        "h3_360/pano_seam_fixed"
+      ],
+      "title": "Result (seam repaired)"
+    },
+    {
+      "id": 200,
+      "type": "MarkdownNote",
+      "pos": [
+        40,
+        120
+      ],
+      "size": [
+        540,
+        760
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "What to download / where to put it",
+      "properties": {},
+      "widgets_values": [
+        "# 360 panorama of a place from one photo - MiniMax H3 image + 360 LoRA + Klein seam repair\n\nThe panorama is generated at 2:1 with the 360 LoRA, then the left/right seam (behind the camera) is repaired with\nFLUX.2 Klein: the image is turned by 180 degrees, the back is painted green and regenerated, and only that band is\npasted back. Two images are saved: the raw panorama and the repaired one.\n\n## Models (in `ComfyUI/models/`)\n| File | Folder |\n|---|---|\n| minimax_h3_image_pruned_int8_convrot.safetensors | `diffusion_models/` |\n| qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors | `text_encoders/` |\n| minimax_h3_image_vae_fp16.safetensors | `vae/` |\n| [h3-360-equirect-lora-v1.safetensors](https://huggingface.co/rehan-fal/minimax-h3-360-equirect-lora/blob/main/h3-360-equirect-lora-v1.safetensors) | `loras/` |\n| [flux-2-klein-9b-fp8.safetensors](https://huggingface.co/black-forest-labs/FLUX.2-klein-9b-fp8/blob/main/flux-2-klein-9b-fp8.safetensors) | `diffusion_models/` |\n| [qwen_3_8b_fp8mixed.safetensors](https://huggingface.co/Comfy-Org/Flux-2-Klein-9B/blob/main/split_files/text_encoders/qwen_3_8b_fp8mixed.safetensors) | `text_encoders/` |\n| [flux2-vae.safetensors](https://huggingface.co/Comfy-Org/Flux-2-Klein-9B/blob/main/split_files/vae/flux2-vae.safetensors) | `vae/` |\n| [flux-2-klein-9B-360-erp-outpaint-lora_V1.safetensors](https://huggingface.co/nomadoor/flux-2-klein-9B-360-erp-outpaint-lora/blob/main/flux-2-klein-9B-360-erp-outpaint-lora_V1.safetensors) | `loras/` |\n\nAny subfolder of `loras/` works: just select the file in the LoRA node.\n\n## Custom nodes (in `ComfyUI/custom_nodes/`)\n- **ComfyUI-Pano360** (180 degree roll): https://github.com/shisa84/ComfyUI-Pano360\n- **ComfyUI-KJNodes** (soft mask edge): https://github.com/kijai/ComfyUI-KJNodes\n\n## Settings to adapt\n- **Reference photo** and **Scene** (what the photo shows, then ahead / right / behind / left / overhead).\n- **Seam repair texts**: Style only (no furniture words) and Back (\"The green area is ...\").\n- Size 1024x512 (2:1), 360 LoRA 0.75. H3 image: 6 steps, cfg 1.\n- Tested on the seaside living room: raw seam correlation -0.2 to 0.65, after repair 0.84 to 0.97.\n"
+      ],
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 201,
+      "type": "SetNode",
+      "pos": [
+        1360,
+        149
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "link": 50
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": []
+        }
+      ],
+      "title": "Set_scene",
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "scene"
+      },
+      "widgets_values": [
+        "scene"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 202,
+      "type": "GetNode",
+      "pos": [
+        1212,
+        2058
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            51
+          ]
+        }
+      ],
+      "title": "Get_scene",
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "widgets_values": [
+        "scene"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 203,
+      "type": "SetNode",
+      "pos": [
+        1219,
+        869
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "link": 52
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": []
+        }
+      ],
+      "title": "Set_style",
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "style"
+      },
+      "widgets_values": [
+        "style"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 204,
+      "type": "GetNode",
+      "pos": [
+        1212,
+        1758
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            53
+          ]
+        }
+      ],
+      "title": "Get_style",
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "widgets_values": [
+        "style"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 205,
+      "type": "SetNode",
+      "pos": [
+        1233,
+        549
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "link": 55
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": []
+        }
+      ],
+      "title": "Set_back",
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "back"
+      },
+      "widgets_values": [
+        "back"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 206,
+      "type": "GetNode",
+      "pos": [
+        1825,
+        1736
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            56
+          ]
+        }
+      ],
+      "title": "Get_back",
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "widgets_values": [
+        "back"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 207,
+      "type": "SetNode",
+      "pos": [
+        440,
+        1009
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "link": 59
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": []
+        }
+      ],
+      "title": "Set_photo",
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "photo"
+      },
+      "widgets_values": [
+        "photo"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 208,
+      "type": "GetNode",
+      "pos": [
+        2742,
+        1709
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            60
+          ]
+        }
+      ],
+      "title": "Get_photo",
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "widgets_values": [
+        "photo"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 209,
+      "type": "SetNode",
+      "pos": [
+        2069,
+        321
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "link": 61
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": []
+        }
+      ],
+      "title": "Set_clip",
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "clip"
+      },
+      "widgets_values": [
+        "clip"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 210,
+      "type": "GetNode",
+      "pos": [
+        3469,
+        1649
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            62
+          ]
+        }
+      ],
+      "title": "Get_clip",
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "widgets_values": [
+        "clip"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 211,
+      "type": "SetNode",
+      "pos": [
+        2069,
+        507
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "link": 63
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": []
+        }
+      ],
+      "title": "Set_vae",
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "vae"
+      },
+      "widgets_values": [
+        "vae"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 212,
+      "type": "GetNode",
+      "pos": [
+        3470,
+        1705
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            64
+          ]
+        }
+      ],
+      "title": "Get_vae",
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "widgets_values": [
+        "vae"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 213,
+      "type": "SetNode",
+      "pos": [
+        1762,
+        1971
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "link": 66
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": []
+        }
+      ],
+      "title": "Set_prompt",
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "prompt"
+      },
+      "widgets_values": [
+        "prompt"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 214,
+      "type": "GetNode",
+      "pos": [
+        3448,
+        1761
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            67
+          ]
+        }
+      ],
+      "title": "Get_prompt",
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "widgets_values": [
+        "prompt"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 215,
+      "type": "SetNode",
+      "pos": [
+        2559,
+        119
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "link": 69
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": []
+        }
+      ],
+      "title": "Set_model",
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "model"
+      },
+      "widgets_values": [
+        "model"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 216,
+      "type": "GetNode",
+      "pos": [
+        4405,
+        1649
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            70
+          ]
+        }
+      ],
+      "title": "Get_model",
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "widgets_values": [
+        "model"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 217,
+      "type": "GetNode",
+      "pos": [
+        4965,
+        1669
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            75
+          ]
+        }
+      ],
+      "title": "Get_vae",
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "widgets_values": [
+        "vae"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 218,
+      "type": "SetNode",
+      "pos": [
+        5360,
+        1649
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "link": 77
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": []
+        }
+      ],
+      "title": "Set_panorama",
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "panorama"
+      },
+      "widgets_values": [
+        "panorama"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 219,
+      "type": "GetNode",
+      "pos": [
+        6322,
+        1985
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            78
+          ]
+        }
+      ],
+      "title": "Get_panorama",
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "widgets_values": [
+        "panorama"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 220,
+      "type": "GetNode",
+      "pos": [
+        6322,
+        1649
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            79
+          ]
+        }
+      ],
+      "title": "Get_panorama",
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "widgets_values": [
+        "panorama"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 221,
+      "type": "SetNode",
+      "pos": [
+        2368,
+        1649
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "link": 83
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": []
+        }
+      ],
+      "title": "Set_repair_prompt",
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "repair_prompt"
+      },
+      "widgets_values": [
+        "repair_prompt"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 222,
+      "type": "GetNode",
+      "pos": [
+        7987,
+        1705
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            84
+          ]
+        }
+      ],
+      "title": "Get_repair_prompt",
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "widgets_values": [
+        "repair_prompt"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 223,
+      "type": "SetNode",
+      "pos": [
+        400,
+        1851
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "link": 85
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": []
+        }
+      ],
+      "title": "Set_klein_clip",
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "klein_clip"
+      },
+      "widgets_values": [
+        "klein_clip"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 224,
+      "type": "GetNode",
+      "pos": [
+        8014,
+        1649
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            86
+          ]
+        }
+      ],
+      "title": "Get_klein_clip",
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "widgets_values": [
+        "klein_clip"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 225,
+      "type": "GetNode",
+      "pos": [
+        8014,
+        2054
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            87
+          ]
+        }
+      ],
+      "title": "Get_klein_clip",
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "widgets_values": [
+        "klein_clip"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 226,
+      "type": "SetNode",
+      "pos": [
+        7236,
+        1649
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "link": 88
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": []
+        }
+      ],
+      "title": "Set_green_roll",
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "green_roll"
+      },
+      "widgets_values": [
+        "green_roll"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 227,
+      "type": "GetNode",
+      "pos": [
+        8011,
+        1869
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            89
+          ]
+        }
+      ],
+      "title": "Get_green_roll",
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "widgets_values": [
+        "green_roll"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 228,
+      "type": "SetNode",
+      "pos": [
+        400,
+        2037
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "link": 90
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": []
+        }
+      ],
+      "title": "Set_klein_vae",
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "klein_vae"
+      },
+      "widgets_values": [
+        "klein_vae"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 229,
+      "type": "GetNode",
+      "pos": [
+        8015,
+        1925
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            91
+          ]
+        }
+      ],
+      "title": "Get_klein_vae",
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "widgets_values": [
+        "klein_vae"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 230,
+      "type": "SetNode",
+      "pos": [
+        850,
+        1649
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "link": 96
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": []
+        }
+      ],
+      "title": "Set_klein_model",
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "klein_model"
+      },
+      "widgets_values": [
+        "klein_model"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 231,
+      "type": "GetNode",
+      "pos": [
+        8941,
+        1649
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            97
+          ]
+        }
+      ],
+      "title": "Get_klein_model",
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "widgets_values": [
+        "klein_model"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 232,
+      "type": "GetNode",
+      "pos": [
+        9535,
+        1669
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            102
+          ]
+        }
+      ],
+      "title": "Get_klein_vae",
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "widgets_values": [
+        "klein_vae"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 233,
+      "type": "GetNode",
+      "pos": [
+        10326,
+        1649
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            103
+          ]
+        }
+      ],
+      "title": "Get_green_roll",
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "widgets_values": [
+        "green_roll"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 234,
+      "type": "SetNode",
+      "pos": [
+        7236,
+        1807
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "link": 105
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": []
+        }
+      ],
+      "title": "Set_rolled_pano",
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "rolled_pano"
+      },
+      "widgets_values": [
+        "rolled_pano"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 235,
+      "type": "GetNode",
+      "pos": [
+        11220,
+        1649
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            106
+          ]
+        }
+      ],
+      "title": "Get_rolled_pano",
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "widgets_values": [
+        "rolled_pano"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 236,
+      "type": "SetNode",
+      "pos": [
+        9962,
+        1649
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "link": 107
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": []
+        }
+      ],
+      "title": "Set_band_image",
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "band_image"
+      },
+      "widgets_values": [
+        "band_image"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 237,
+      "type": "GetNode",
+      "pos": [
+        11217,
+        1705
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            108
+          ]
+        }
+      ],
+      "title": "Get_band_image",
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "widgets_values": [
+        "band_image"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 238,
+      "type": "SetNode",
+      "pos": [
+        6755,
+        1985
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "link": 112
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": []
+        }
+      ],
+      "title": "Set_pano_w",
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "pano_w"
+      },
+      "widgets_values": [
+        "pano_w"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 239,
+      "type": "GetNode",
+      "pos": [
+        12162,
+        1695
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            113
+          ]
+        }
+      ],
+      "title": "Get_pano_w",
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "widgets_values": [
+        "pano_w"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 240,
+      "type": "SetNode",
+      "pos": [
+        6755,
+        2041
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "link": 114
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": []
+        }
+      ],
+      "title": "Set_pano_h",
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "pano_h"
+      },
+      "widgets_values": [
+        "pano_h"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    },
+    {
+      "id": 241,
+      "type": "GetNode",
+      "pos": [
+        12164,
+        1751
+      ],
+      "size": [
+        225,
+        34
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            115
+          ]
+        }
+      ],
+      "title": "Get_pano_h",
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "widgets_values": [
+        "pano_h"
+      ],
+      "color": "#444444",
+      "bgcolor": "#2b2b2b"
+    }
+  ],
+  "links": [
+    [
+      50,
+      104,
+      0,
+      201,
+      0,
+      "STRING"
+    ],
+    [
+      51,
+      202,
+      0,
+      103,
+      1,
+      "STRING"
+    ],
+    [
+      52,
+      107,
+      0,
+      203,
+      0,
+      "STRING"
+    ],
+    [
+      53,
+      204,
+      0,
+      108,
+      1,
+      "STRING"
+    ],
+    [
+      54,
+      108,
+      0,
+      109,
+      0,
+      "STRING"
+    ],
+    [
+      55,
+      105,
+      0,
+      205,
+      0,
+      "STRING"
+    ],
+    [
+      56,
+      206,
+      0,
+      109,
+      1,
+      "STRING"
+    ],
+    [
+      57,
+      1,
+      0,
+      2,
+      0,
+      "MODEL"
+    ],
+    [
+      58,
+      41,
+      0,
+      42,
+      0,
+      "MODEL"
+    ],
+    [
+      59,
+      10,
+      0,
+      207,
+      0,
+      "IMAGE"
+    ],
+    [
+      60,
+      208,
+      0,
+      11,
+      0,
+      "IMAGE"
+    ],
+    [
+      61,
+      3,
+      0,
+      209,
+      0,
+      "CLIP"
+    ],
+    [
+      62,
+      210,
+      0,
+      20,
+      0,
+      "CLIP"
+    ],
+    [
+      63,
+      4,
+      0,
+      211,
+      0,
+      "VAE"
+    ],
+    [
+      64,
+      212,
+      0,
+      20,
+      4,
+      "VAE"
+    ],
+    [
+      65,
+      11,
+      0,
+      20,
+      5,
+      "IMAGE"
+    ],
+    [
+      66,
+      103,
+      0,
+      213,
+      0,
+      "STRING"
+    ],
+    [
+      67,
+      214,
+      0,
+      20,
+      1,
+      "STRING"
+    ],
+    [
+      68,
+      20,
+      0,
+      21,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      69,
+      2,
+      0,
+      215,
+      0,
+      "MODEL"
+    ],
+    [
+      70,
+      216,
+      0,
+      22,
+      0,
+      "MODEL"
+    ],
+    [
+      71,
+      20,
+      0,
+      22,
+      6,
+      "CONDITIONING"
+    ],
+    [
+      72,
+      21,
+      0,
+      22,
+      7,
+      "CONDITIONING"
+    ],
+    [
+      73,
+      20,
+      1,
+      22,
+      8,
+      "LATENT"
+    ],
+    [
+      74,
+      22,
+      0,
+      23,
+      0,
+      "LATENT"
+    ],
+    [
+      75,
+      217,
+      0,
+      23,
+      1,
+      "VAE"
+    ],
+    [
+      76,
+      23,
+      0,
+      24,
+      0,
+      "IMAGE"
+    ],
+    [
+      77,
+      23,
+      0,
+      218,
+      0,
+      "IMAGE"
+    ],
+    [
+      78,
+      219,
+      0,
+      51,
+      0,
+      "IMAGE"
+    ],
+    [
+      79,
+      220,
+      0,
+      52,
+      0,
+      "IMAGE"
+    ],
+    [
+      80,
+      52,
+      0,
+      53,
+      0,
+      "IMAGE"
+    ],
+    [
+      81,
+      52,
+      0,
+      54,
+      0,
+      "IMAGE"
+    ],
+    [
+      82,
+      53,
+      0,
+      55,
+      0,
+      "IMAGE"
+    ],
+    [
+      83,
+      109,
+      0,
+      221,
+      0,
+      "STRING"
+    ],
+    [
+      84,
+      222,
+      0,
+      60,
+      0,
+      "STRING"
+    ],
+    [
+      85,
+      43,
+      0,
+      223,
+      0,
+      "CLIP"
+    ],
+    [
+      86,
+      224,
+      0,
+      60,
+      1,
+      "CLIP"
+    ],
+    [
+      87,
+      225,
+      0,
+      61,
+      1,
+      "CLIP"
+    ],
+    [
+      88,
+      53,
+      0,
+      226,
+      0,
+      "IMAGE"
+    ],
+    [
+      89,
+      227,
+      0,
+      62,
+      0,
+      "IMAGE"
+    ],
+    [
+      90,
+      44,
+      0,
+      228,
+      0,
+      "VAE"
+    ],
+    [
+      91,
+      229,
+      0,
+      62,
+      1,
+      "VAE"
+    ],
+    [
+      92,
+      60,
+      0,
+      63,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      93,
+      62,
+      0,
+      63,
+      1,
+      "LATENT"
+    ],
+    [
+      94,
+      61,
+      0,
+      64,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      95,
+      62,
+      0,
+      64,
+      1,
+      "LATENT"
+    ],
+    [
+      96,
+      42,
+      0,
+      230,
+      0,
+      "MODEL"
+    ],
+    [
+      97,
+      231,
+      0,
+      66,
+      0,
+      "MODEL"
+    ],
+    [
+      98,
+      63,
+      0,
+      66,
+      6,
+      "CONDITIONING"
+    ],
+    [
+      99,
+      64,
+      0,
+      66,
+      7,
+      "CONDITIONING"
+    ],
+    [
+      100,
+      65,
+      0,
+      66,
+      8,
+      "LATENT"
+    ],
+    [
+      101,
+      66,
+      0,
+      67,
+      0,
+      "LATENT"
+    ],
+    [
+      102,
+      232,
+      0,
+      67,
+      1,
+      "VAE"
+    ],
+    [
+      103,
+      233,
+      0,
+      70,
+      0,
+      "IMAGE"
+    ],
+    [
+      104,
+      70,
+      0,
+      71,
+      0,
+      "MASK"
+    ],
+    [
+      105,
+      54,
+      0,
+      234,
+      0,
+      "IMAGE"
+    ],
+    [
+      106,
+      235,
+      0,
+      72,
+      0,
+      "IMAGE"
+    ],
+    [
+      107,
+      67,
+      0,
+      236,
+      0,
+      "IMAGE"
+    ],
+    [
+      108,
+      237,
+      0,
+      72,
+      1,
+      "IMAGE"
+    ],
+    [
+      109,
+      71,
+      0,
+      72,
+      5,
+      "MASK"
+    ],
+    [
+      110,
+      72,
+      0,
+      73,
+      0,
+      "IMAGE"
+    ],
+    [
+      111,
+      73,
+      0,
+      74,
+      0,
+      "IMAGE"
+    ],
+    [
+      112,
+      51,
+      0,
+      238,
+      0,
+      "INT"
+    ],
+    [
+      113,
+      239,
+      0,
+      74,
+      2,
+      "INT"
+    ],
+    [
+      114,
+      51,
+      1,
+      240,
+      0,
+      "INT"
+    ],
+    [
+      115,
+      241,
+      0,
+      74,
+      3,
+      "INT"
+    ],
+    [
+      116,
+      74,
+      0,
+      75,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "1  SETTINGS",
+      "bounding": [
+        0,
+        0,
+        1519,
+        1420
+      ],
+      "color": "#2f8f4e",
+      "flags": {}
+    },
+    {
+      "id": 2,
+      "title": "2  MODELS",
+      "bounding": [
+        1629,
+        0,
+        1089,
+        576
+      ],
+      "color": "#6b6b6b",
+      "flags": {}
+    },
+    {
+      "id": 3,
+      "title": "3  KLEIN MODELS (SEAM REPAIR)",
+      "bounding": [
+        0,
+        1530,
+        1042,
+        576
+      ],
+      "color": "#6b6b6b",
+      "flags": {}
+    },
+    {
+      "id": 4,
+      "title": "4  PROMPTS",
+      "bounding": [
+        1152,
+        1530,
+        1420,
+        632
+      ],
+      "color": "#6b6b6b",
+      "flags": {}
+    },
+    {
+      "id": 5,
+      "title": "5  360 PANORAMA",
+      "bounding": [
+        2682,
+        1530,
+        3470,
+        470
+      ],
+      "color": "#6b6b6b",
+      "flags": {}
+    },
+    {
+      "id": 6,
+      "title": "6  ROLL 180 + GREEN BAND",
+      "bounding": [
+        6262,
+        1530,
+        1555,
+        551
+      ],
+      "color": "#6b6b6b",
+      "flags": {}
+    },
+    {
+      "id": 7,
+      "title": "7  REGENERATE THE BAND",
+      "bounding": [
+        7927,
+        1530,
+        2229,
+        655
+      ],
+      "color": "#6b6b6b",
+      "flags": {}
+    },
+    {
+      "id": 8,
+      "title": "8  PASTE THE BAND BACK + SAVE",
+      "bounding": [
+        10266,
+        1530,
+        3006,
+        470
+      ],
+      "color": "#6b6b6b",
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.35,
+      "offset": [
+        100,
+        100
+      ]
+    }
+  },
+  "version": 0.4
+}
